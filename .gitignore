@@ -1,0 +1,8 @@
+*.exe
+*.py
+*.pyc
+__pycache__/
+cache/
+settings.json
+build/
+dist/
