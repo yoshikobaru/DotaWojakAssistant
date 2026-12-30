@@ -1,4 +1,5 @@
 {
-  "version": "1.0.2",
-  "download_url": "https://github.com/yoshikobaru/DotaWojakAssistant/releases/latest/download/DotaWojakAssistant.exe"
+  "version": "1.0.3",
+  "download_url": "https://github.com/yoshikobaru/DotaWojakAssistant/releases/latest/download/DotaWojakAssistant.exe",
+  "notes": "Переписан трекер врагов в тумане войны на миникарте + вкладка «Миникарта»; добавлен «Разбор косяков по таймкодам» в Боевом отчёте."
 }
