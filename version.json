@@ -1,5 +1,5 @@
 {
-  "version": "1.0.7",
+  "version": "1.0.8",
   "download_url": "https://github.com/yoshikobaru/DotaWojakAssistant/releases/latest/download/DotaWojakAssistant.exe",
-  "notes": "Вшиты недостающие системные библиотеки VC++ 2015-2022 (для чистой Windows), отключён UPX (меньше ложных срабатываний антивируса) и добавлен crash.log при ошибках запуска."
+  "notes": "Исправлен краш [WinError 1005] на ПК с нераспознанными/RAW-томами (например D:\\SteamLibrary) при поиске папок Steam."
 }
