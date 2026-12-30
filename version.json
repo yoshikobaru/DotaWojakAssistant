@@ -1,5 +1,5 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "download_url": "https://github.com/yoshikobaru/DotaWojakAssistant/releases/latest/download/DotaWojakAssistant.exe",
-  "notes": "Хотфикс трекера миникарты в .exe (убрана зависимость от PIL, из-за которой в exe не запускались призраки на миникарте и калибровка)."
+  "notes": "Вшиты недостающие системные библиотеки VC++ 2015-2022 (для чистой Windows), отключён UPX (меньше ложных срабатываний антивируса) и добавлен crash.log при ошибках запуска."
 }
