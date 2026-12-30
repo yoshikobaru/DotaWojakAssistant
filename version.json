@@ -1,5 +1,5 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "download_url": "https://github.com/yoshikobaru/DotaWojakAssistant/releases/latest/download/DotaWojakAssistant.exe",
-  "notes": "Исправлен краш [WinError 1005] на ПК с нераспознанными/RAW-томами (например D:\\SteamLibrary) при поиске папок Steam."
+  "notes": "Убраны фантомные срабатывания на миникарте (только подтверждённые герои), добавлено точное примагничивание иконок врагов (±6px + 1px) и запоминание всех 5 слотов вражеской панели."
 }
