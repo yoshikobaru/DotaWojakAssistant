@@ -1,5 +1,5 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "download_url": "https://github.com/yoshikobaru/DotaWojakAssistant/releases/latest/download/DotaWojakAssistant.exe",
-  "notes": "Хотфикс окна настроек (убран краш в v1.0.4), возвращена кнопка закрытия и авто-восстановление обнулённого settings.json."
+  "notes": "Хотфикс трекера миникарты в .exe (убрана зависимость от PIL, из-за которой в exe не запускались призраки на миникарте и калибровка)."
 }
